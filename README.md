@@ -25,7 +25,9 @@ Kesimpulan dari penelitian ini menunjukkan bahwa Random Forest dan XGBoost mampu
 ## Cara Menjalankan Notebook
 Download Repository ini lalu unzip
 Kemudian depedensi yang diperlukan adalah : numpy, pandas, matplotlib, seaborn, holidays, scikit-learn, xgboost, openpyxl, ipykernel
-Atau bisa menjalankan baris ini di cmd : pip install numpy pandas matplotlib seaborn holidays scikit-learn xgboost openpyxl ipykernel
+
+Atau bisa menjalankan baris ini di cmd : "pip install numpy pandas matplotlib seaborn holidays scikit-learn xgboost openpyxl ipykernel"
+
 Kemudian Notebook harusnya bisa dijalankan tanpa error, path ke dataset mentah juga sudah disesuaikan dengan format pengumpulan tugas.
 
 ## Jurnal Tujuan
